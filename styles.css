@@ -1,0 +1,361 @@
+/* Жалпы және Қайта Қалпына келтіру Стильдері */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+.container {
+    width: 80%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: #fff; 
+}
+
+ul {
+    list-style: none;
+}
+
+.section-heading {
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 24px;
+    margin-bottom: 40px;
+    position: relative;
+    padding-top: 50px; 
+    color: #333;
+}
+.section-heading::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 3px;
+    background-color: #1abc9c; /* Жасыл акцент */
+    margin: 10px auto 0;
+}
+
+/* ################# HEADER СЕКЦИЯСЫ ################# */
+.main-header {
+    background-color: #fff;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+    color: #333;
+}
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.main-header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+.main-header nav ul {
+    display: flex;
+}
+.main-header nav ul li a {
+    color: #333;
+    padding: 10px 15px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+.main-header nav ul li a.active {
+    color: #1abc9c;
+    border-bottom: 2px solid #1abc9c;
+}
+.main-header nav ul li a:hover {
+    color: #1abc9c;
+}
+.main-header .blog-link {
+    background-color: #e67e22; /* Қызғылт сары түс */
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 3px;
+    margin-left: 10px;
+}
+/* ################# HERO СЕКЦИЯСЫ ################# */
+.hero-section {
+    background-color: #34495e; /* Қою сұр-көк түс */
+    color: #fff;
+    text-align: center;
+    padding: 80px 0 150px; 
+    position: relative;
+    overflow: hidden;
+}
+.hero-section .container {
+    position: relative;
+    z-index: 10;
+}
+.hero-section .main-title {
+    font-size: 42px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.hero-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.btn-learn-more {
+    display: inline-block;
+    background-color: #e67e22; /* Қызғылт сары түс */
+    color: #fff;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+.btn-learn-more:hover {
+    background-color: #d35400;
+}
+
+.city-silhouette {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px; 
+    background: linear-gradient(to right, #2c3e50 0%, #34495e 50%, #2c3e50 100%);
+    opacity: 0.8;
+    z-index: 5;
+}
+
+/* ################# НЕГІЗГІ МАҚСАТТАР СЕКЦИЯСЫ ################# */
+.services-section {
+    padding: 0 0 50px; 
+    background-color: #ecf0f1;
+    margin-top: -60px; 
+    position: relative;
+    z-index: 20;
+}
+.service-list {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 20px 0;
+}
+.service-item {
+    width: 20%;
+}
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #3498db; /* Көк түс */
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: #fff;
+    border: 5px solid #fff; 
+    box-shadow: 0 0 0 5px #3498db; 
+}
+.service-item h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+.service-item p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* ################# ДАҒДЫЛАР СЕКЦИЯСЫ ################# */
+.portfolio-section {
+    background-color: #34495e; 
+    color: #fff;
+    padding-bottom: 50px;
+}
+.portfolio-section .section-heading {
+    color: #fff;
+}
+.portfolio-section .section-heading::after {
+    background-color: #e67e22; /* Қызғылт сары түс */
+}
+.portfolio-grid {
+    display: flex;
+    justify-content: space-around; /* Жетістіктеріңіз аз болғандықтан space-around қолданамыз */
+    gap: 20px;
+    padding-top: 20px;
+}
+.portfolio-item {
+    width: 30%;
+    text-align: center;
+}
+/* ################# ДАҒДЫЛАР СЕКЦИЯСЫНДАҒЫ СУРЕТТЕРДІ КӨРСЕТУ */
+
+.image-placeholder {
+    width: 100%;
+    height: 180px;
+    background-color: #2c3e50; /* Фондық түс қажет емес, бірақ сақтай аламыз */
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #7f8c8d;
+    overflow: hidden; /* Сурет блоктың шегінен шығып кетпес үшін */
+}
+
+/* Жаңа стиль: IMG тегін image-placeholder ішінде толық толтыру */
+.image-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Суреттің пропорциясын сақтай отырып, толық толтыру */
+    display: block;
+}
+
+/* Моушн Дизайн үшін ерекше стильді сақтаймыз */
+.image-placeholder.detailed {
+    background-color: #3498db; 
+    flex-direction: column;
+}
+
+/* Моушн дизайн блогында сурет болмай, иконка тұратындықтан, бұл жерде img стилі қолданылмайды. */
+.image-placeholder.detailed .fa-film {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+.portfolio-item p {
+    margin: 5px 0;
+}
+.portfolio-item .subtitle {
+    font-size: 12px;
+    color: #bdc3c7;
+}
+
+/* ################# СТУДИЯ КӨРІНІСІ СЕКЦИЯСЫ ################# */
+.what-we-offer-section {
+    padding: 0 0 50px;
+    background-color: #fff;
+}
+.offer-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding-top: 20px;
+}
+.offer-item {
+    width: 25%;
+    padding: 10px;
+    font-size: 14px;
+}
+.offer-item h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #34495e;
+}
+.learn-more-link {
+    color: #3498db; 
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* ################# ШАБЫТ СЕКЦИЯСЫ ################# */
+.testimonials-section {
+    background-color: #ecf0f1; 
+    text-align: center;
+    padding: 50px 0;
+}
+.testimonials-section .section-heading {
+    padding-top: 0;
+}
+.testimonial-text {
+    font-size: 18px;
+    font-style: italic;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+.author {
+    font-weight: bold;
+    margin-top: 20px;
+    color: #34495e;
+}
+.author-images {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+}
+.author-image-placeholder {
+    width: 50px;
+    height: 50px;
+    background-color: #bdc3c7;
+    border-radius: 50%;
+    border: 3px solid transparent;
+}
+.author-image-placeholder.active {
+    background-color: #3498db;
+    border-color: #3498db;
+}
+
+/* ################# FOOTER СЕКЦИЯСЫ ################# */
+.main-footer {
+    background-color: #2c3e50; 
+    color: #bdc3c7;
+    padding: 50px 0;
+    font-size: 14px;
+}
+.main-footer .container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+.footer-column {
+    width: 25%;
+}
+.footer-column h3 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #34495e; 
+    padding-bottom: 10px;
+}
+.footer-column p {
+    margin-bottom: 10px;
+}
+.tweet-time, .project-time {
+    color: #7f8c8d;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+.newsletter-form input {
+    width: 60%;
+    padding: 8px;
+    border: none;
+    border-radius: 3px;
+    margin-right: 5px;
+}
+.newsletter-form button {
+    padding: 8px 15px;
+    background-color: #3498db; 
+    color: #fff;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.contact-info p:last-child {
+    color: #3498db; 
+}
+
+.fa {
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+}
